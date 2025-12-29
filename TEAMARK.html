@@ -1,0 +1,516 @@
+<!doctype html>
+<html>
+<head>
+<title>MY TEAM</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0" /><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>.wel{border:purple solid;}
+
+    /* Styles for the navigation */
+ nav{
+  background-color:  #ac44ae;
+      height: 99PX;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav ul {
+      margin: 0;
+      padding: 0;
+      list-style-type: none;
+      display: flex;
+    }
+
+    nav li {
+      margin-right: 20px;
+    }
+
+    nav a {
+      display: block;
+      color: white;
+      text-align: center;
+      padding: 14px 16px;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      background-color: #111;
+    }
+
+    /* Styles for the logo */
+    .logo {
+      display: flex;
+      align-items: center;
+      margin-right: 20px;
+    }
+
+      .logo img {
+      height: 90px;
+      width: auto;
+      margin-left: 10px;
+    }
+
+    /* Styles for the search box */
+    .search-box {
+      margin-left: 20px;
+    }
+
+    .search-box input[type="text"] {
+      padding: 8px;
+      border-radius: 5px;
+      border: none;
+    }
+
+    /* Media query for responsive navigation */
+    @media screen and (max-width: 600px) {
+      nav {
+        flex-direction: column;
+        height: auto;
+      }
+
+      nav ul {
+        flex-direction: column;
+      }
+
+      .logo {
+        margin: 10px;
+      }
+
+      .search-box {
+        margin: 10px;
+      }
+    }
+
+#body2{
+text-align:center;}
+
+footer{
+position: fixed;
+bottom: 0;
+left: 0;
+right: 0;
+background: #ac44ae;
+
+display: flex;
+justify-content: center;
+
+flex-direction:column;
+font-family:calibri;
+}
+footer .social_icon, .menu
+
+{
+position:relative;
+display: flex;
+justify-content: center;
+
+margin: 10px 0;
+flex-wrap: wrap;
+}
+footer .social_icon li, .menu
+
+{
+list-style: none;
+}
+footer .social_icon li a, .menu a
+
+{
+font-size: 2em;
+color: #fff;
+margin: 0 10px;
+display: inline-block;
+transition: 0.5s;
+}
+footer .social_icon li a:hover
+{
+transform: translateY(-10px)
+}
+footer .menu a
+{
+font-size: 1.2em;
+color: #fff;
+margin: 0 10px;
+display: inline-block;
+transition: 0.5s;
+text-decoration: none;
+opacity: 0.70;
+}
+footer .menu a:hover
+{
+opacity: 1;
+}
+
+footer p
+{
+color:#fff;
+text-align: center;
+margin-top: 15px
+}
+
+footer .wave
+{
+      position: absolute;
+      top: -100px;
+left: 0;
+width: 100%;
+height: 100px;
+background:url(Pwave.png);
+background-size: 1000px 100px;
+}
+footer .wave#wave1
+{
+z-index: 1000;
+opacity: 1;
+bottom: 0;
+animation: animatewave 2s linear infinite;
+}
+footer .wave#wave2
+{
+z-index: 999;
+opacity: 0.5;
+bottom: 0;
+animation: animatewave_2 3s linear infinite;
+}
+footer .wave#wave3
+{
+z-index: 995;
+opacity: 0.3;
+bottom: 0;
+animation: animatewave_3 4s linear infinite;
+}
+footer .wave#wave4
+{
+z-index: 990;
+opacity: 0.1;
+bottom: 0;
+animation: animatewave_4 4s linear infinite;
+}
+@keyframes animatewave
+{
+0%{background-position-x: 1000px;}
+0%{background-position-x: 1000px;}
+}
+@keyframes animatewave_2
+{
+0%{background-position-x: 08px;}
+0%{background-position-x: 1000px;}
+}
+@keyframes animatewave_3
+{
+0%{background-position-x: 334px;}
+0%{background-position-x: 1000px;}
+}
+@keyframes animatewave_4
+{
+0%{background-position-x: 844px;}
+0%{background-position-x: 1000px;}
+}
+form{
+  background: content-box;
+  margin-left: 35%;
+  margin-right: 40%;
+  border: transparent;
+}
+p{
+  color: #fff;
+  padding: 1px;
+  margin: 0%;
+}
+.front{
+color: #fff;
+size: 323px;}
+label{
+position: relative;
+width: 160px;
+height: 80px;
+}
+button.reset{
+  color:#b10f0f;
+  box-shadow: 10px 10px 10px -1px #2607387c,
+  -10px -10px 10px -1px #791fb6b3;
+
+}
+.selectmenu{
+color: #001aff;
+font-size: 19px;
+
+}
+.inputbox{
+  position: relative;
+  width: 250px;
+  
+}
+.inputbox input{
+  width: 95%;
+background: transparent;
+color: #fff;
+border: transparent;
+outline: none;
+box-shadow: none;
+font-size: 1em;
+letter-spacing: 0.1em;
+padding: 10px 0 9px;
+}
+.inputbox span{
+  position: absolute;
+  left: 0;
+padding: 10px 0 5px;
+color: rgb(255, 255, 255);
+text-transform: uppercase;
+pointer-events: none;
+letter-spacing: 0.1em;
+transition: 0.5s;
+
+}
+.inputbox input:valid ~ span,
+.inputbox input:focus ~ span
+{
+  color: #fffb00;
+  transform: translateY(-16px);
+  font-size: 0.8em;
+}
+
+.inputbox i{
+position: absolute;
+left: 0;
+bottom: 0;
+width: 100%;
+height: 1px;
+background: #ffffff;
+overflow: hidden;
+}
+.inputbox i::before
+{
+  content: '';
+  position: absolute;
+  left: -100%;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg,#ff1b69, #ff0, #2196f3, #9c27b0, #ff1b69);
+  animation: line 1s linear infinite;
+}
+
+.inputbox input:valid ~ i::before,
+.inputbox input:focus ~ i::before
+{
+  left: 0;
+}
+@keyframes line {
+  0%{
+    background-position: 0;
+  }  
+  100%{
+    background-position: 390px;
+  }  
+}
+.contain{
+
+width: 100%;
+background: transparent;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+button{
+  height: 50px;
+  font-size: 20px;
+  font-weight: 500;
+  width: 100%;
+  padding: 0;
+  margin: 15px;
+  background: #4d174e;
+  cursor: pointer;
+  border: none;
+  border-radius: 45px;
+  color: #00a037;
+  box-shadow: 10px 10px 10px -1px #2607387c,
+  -10px -10px 10px -1px #8f27ccb3;
+}
+.dropdown {
+      position: relative;
+      display: inline-block;
+    }
+
+    .dropbtn {
+      background-color: #4d174e;
+      color: #ff9100;
+      padding: 12px;
+      font-size: 16px;
+      border: none;
+      cursor: pointer;
+    
+    }
+
+    .dropdown-content {
+      left: 25%;
+      display: none;
+      position: absolute;
+      background-color: #4d174e;
+      min-width: 160px;
+      box-shadow:-7px -7px 10px -1px #8f27ccb3,
+      10px 10px 10px -1px #2607387c;
+      z-index: 1;
+      border-radius: 8px;
+      
+    }
+
+    .dropdown-content a {
+      color: #ff9100;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+      font-size: 20px;
+    }
+
+    .dropdown-content a:hover {
+      background-color: #61138fb3;
+    }
+
+    .show {
+      display: block;
+    }
+
+fieldset{
+  box-shadow: 10px 10px 10px -1px #2607387c,
+  -10px -10px 10px -1px #8f27ccb3; 
+  border-radius: 20px;
+  border: transparent;
+}
+legend{
+  align-items: center;
+  text-align: center;
+  color: #ffffff7c;
+}
+</style>
+<script>
+  function toggleDropdown() {
+    var dropdown = document.getElementById("myDropdown");
+    dropdown.classList.toggle("show");
+  }
+
+  function selectOption(option) {
+    var selectedOption = document.getElementById("selectedOption");
+    selectedOption.innerText = option;
+    toggleDropdown();
+  }
+</script>
+
+</head>
+<body bgcolor="#4d174e">
+  <!----------------------------------------------HEAD-----------welcome------------------------------------------------------------>
+
+<div id="body2">
+<nav>
+    <div class="search-box">
+      <input type="text" placeholder="Search...">
+    </div>
+    <div class="logo">
+       <a href="logo.html"><img src="dev.png" alt="Logo"></a>
+      <h1>Aditya Kumar.in</h1>
+    </div>
+    <ul>
+      <li><a href="intex.html">Home</a></li>
+      <li><a href="epk.html">Epk</a></li>
+      <li><a href="about me.html">About</a></li>
+      <li><a href="TEAMARK.html">Join Us</a></li>
+      <li><a href="LINKS.html">Contact</a></li>
+    </ul>
+  </nav>
+</div>
+<BR><BR>
+<HEADER Align="center" class="wel">
+<font color="aqua" size="9">FILL THIS FORM TO JOIN US
+</font><B> <font color="#0909" size="9"><B> ARK</B>
+<BR>
+</font><font color="aqua" size="5">WELCOME TO OUR TEAM 
+</font><B> 
+</HEADER>
+<BR>
+
+<!-----------------------------------------------------BODY--------form----------------------------------------------------------------->
+
+  <form action="https://formspree.io/f/moqzokbb" method="POST"><legend><h2 class="del">FILL THIS FORM</h2></legend><fieldset>
+
+   <div class="inputbox">
+     <input type="text" name="name" required="required">
+    <span>NAME</span>
+    <i></i>
+   </div><br><br>
+   <div class="inputbox">
+    <input type="text" name="FATHER'S NAME" required="required">
+    <span>FATHER'S NAME</span>
+    <i></i>
+   </div><br><br>
+    <div class="inputbox">
+    <input type="text" name="MOTHER'S NAME" required="required">
+    <span>MOTHER'S NAME</span>
+    <i></i>
+   </div><br><br>
+   <div class="inputbox">
+     <input type="text" name="ADDRESS" required="required">
+    <span>ADDRESS</span>
+    <i></i>
+   </div><br><br>
+   <div class="inputbox">
+    <input type="email" name="EMAIL ID" required="required">
+    <span>EMAIL</span>
+    <i></i>
+   </div>
+   <BR>
+    <div class="dropdown">
+      <button type="button" onclick="toggleDropdown()" class="dropbtn" name="bhasha">
+        <span id="selectedOption">Select Languages</span>
+        <i class="fa fa-caret-down"></i>
+      </button>
+      <div id="myDropdown" class="dropdown-content">
+       <a href="#" onclick="selectOption('HTML')"name="HTML"><ion-icon name="logo-html5" class="icon"></ion-icon> HTML</a>
+        <a href="#" onclick="selectOption('CSS')"name="CSS"><i class="fa fa-css3"></i> CSS</a>
+        <a href="#" onclick="selectOption('Java')"name="js"><ion-icon name="logo-nodejs"  class="icon"></ion-icon> Java</a>
+        <a href="#" onclick="selectOption('All')"name="all"><ion-icon name="file-tray-full"></ion-icon>&nbsp;ALL</a>
+      </div>     <!-- <div class="pop">LANGVAGES</div>
+   <div class="selectmenu">
+ <select name="LAGUAGES" required="required" id="f">
+    <option name="frontend"><ion-icon name="logo-html5" class="icon">HTML</ion-icon></option>
+    <option name="backend"><ion-icon name="logo-css3" class="icon">CSS</ion-icon></option>
+    <option name="Fullstack"><ion-icon name="logo-nodejs"  class="icon">JAVA</ion-icon></option>
+    <option name="Fullstack"><ion-icon name="file-tray-full">ALL</ion-icon></option>
+   </select></div> -->
+   <div class="contain">   <button TYPE="submit"><i class="fa fa-send"></i>SUBMIT</button>
+   <button TYPE="reset" class="reset"><ion-icon name="reload-circle"></ion-icon>RESET</button>
+</div></fieldset>
+ </form>
+
+</div>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<footer>
+<div>
+         <div class="wave" id="wave1"></div>
+         <div class="wave" id="wave2"></div>
+         <div class="wave" id="wave3"></div>
+         <div class="wave" id="wave4"></div>
+</div>
+
+<ul class="social_icon">
+  <li><a href="https://facebook.com/ark(adi.r.kumar)/follow-UHY38jhsdf72"><ion-icon name="logo-facebook"></ion-icon></a></li>
+  <li><a href="https://in.linkedin.com/in/aditya-kumar-b94a03277"><ion-icon name="logo-linkedin"></ion-icon></a></li>
+  <li><a href="https://twitter.com/aditya-kumar/login-uty95sarASrf"><ion-icon name="logo-twitter"></ion-icon></a></li>
+  <li><a href="https://youtube.com/@gyanibro47"><ion-icon name="logo-youtube"></ion-icon></a></li>
+  <li><a href="https://instagram.com/aditya_kumar_2602?igshid=NTc4MTIwNjQ2YQ=="><ion-icon name="logo-instagram"></ion-icon></a></li>
+  </ul>
+<ul class="menu">
+<li><a href="intex.html">Home</a></li>
+<li><a href="TEAMARK.html">Join Us</a></li>
+<li><a href="epk.html">Epk</a></li>
+<li><a href="about me.html">About Us</a></li>
+<li><a href="#">Team</a></li>
+<li><a href="LINKS.html">Contract</a></li>
+</ul>
+<p>©2023 | All Rights Reserved  </p>
+</footer>
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</div>
+</body>
+</html>

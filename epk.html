@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title><style>
+    body{
+      overflow: unset;
+    }
+        /* Styles for the navigation */
+
+     nav {
+          background-color: #1a1818;
+          height: 99PX;
+         display: flex;
+          justify-content: space-between;
+          align-items: center;
+        }
+    
+        nav ul {
+          margin: 0;
+          padding: 0;
+          list-style-type: none;
+         display: flex;
+        }
+    
+        nav li {
+          margin-right: 20px;
+        }
+    
+        nav a {
+         display: block;
+          color: white;
+          text-align: center;
+          padding: 14px 16px;
+          text-decoration: none;
+        }
+    
+        nav a:hover {
+          color: #5f5e69;
+        }
+    
+        /* Styles for the logo */
+        .logo {
+         display: flex;
+          align-items: center;
+          margin-right: 20px;
+        }
+    
+          .logo img {
+          height: 90px;
+          width: auto;
+          margin-left: 10px;
+        }
+    
+        /* Styles for the search box */
+        .search-box {
+          margin-left: 20px;
+        }
+    
+        .search-box input[type="text"] {
+          padding: 8px;
+          border-radius: 5px;
+          border: none;
+        }
+    
+        /* Media query for responsive navigation */
+        @media screen and (max-width: 600px) {
+          nav {
+            flex-direction: column;
+            height: auto;
+          }
+    
+          nav ul {
+            flex-direction: column;
+          }
+    
+          .logo {
+            margin: 10px;
+          }
+    
+          .search-box {
+            margin: 10px;
+          }
+        }
+    
+    #body2{
+    text-align:center;}
+    img{
+      height: 85vh;
+      right: 20px;
+    }
+    .cols{
+      bottom: 0;
+    }
+    .topline{
+     display: block;
+      position: relative;
+      font-size: 35px;
+      letter-spacing: 5px;
+      color: #828d92ab;
+    }
+    .topline::after{
+      position: absolute;
+      content: '';
+      height: 4px;
+      width: 45px;
+      bottom: 10px;
+      background-color: rgb(0, 0, 0);
+    }
+    #typed-output{
+      color: #545658;
+    }
+    .pop{
+      height: 80px;
+    }
+    #typed-output {
+          font-size: 80px;
+          text-transform: capitalize;
+        }
+    #op{
+     display: block;
+      width: 90%;
+      font-size: 1.2em;
+      color: #828d92ab;
+    }
+    .imgbox{
+      position: relative;
+      height: 100%;
+      width: 100%;
+    }
+    .imgbox img{
+      z-index: 2;
+      height: 78.5vh;
+      position: relative;
+      animation: animateuser 3s linear infinite;
+    }
+    @keyframes animateuser {
+     50%{
+    bottom: 20%;
+     } 
+    }
+    .imgbox #splash{
+      z-index: 1;
+      position: absolute;
+      top: 50%;
+      left:0;
+      overflow: hidden;
+    
+    animation: animate 4s linear infinite;
+    }
+    @keyframes animate {
+      50%{
+    
+        top: -90px;
+        right: 20px;
+      }
+    }
+    .uot{
+      display: inline-flex;
+      size: 80px;
+    }
+    .highlight{
+      size: 30px;
+    }
+    footer{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #1a1818;
+    
+    display: flex;
+    justify-content: center;
+    
+    flex-direction:column;
+    font-family:calibri;
+    }
+    footer .social_icon, .menu
+    
+    {
+    position:relative;
+    display: flex;
+    justify-content: center;
+    margin: 10px 0;
+    flex-wrap: wrap;
+    }
+    footer .social_icon li, .menu
+    
+    {
+    list-style: none;
+    }
+    footer .social_icon li a, .menu a
+    
+    {
+    font-size: 2em;
+    color: #fff;
+    margin: 0 10px;
+    display: inline-block;
+    transition: 0.5s;
+    }
+    footer .social_icon li a:hover
+    {
+    transform: translateY(-10px)
+    }
+    footer .menu a
+    {
+    font-size: 1.2em;
+    color: #fff;
+    margin: 0 10px;
+    display: inline-block;
+    transition: 0.5s;
+    text-decoration: none;
+    opacity: 0.70;
+    }
+    footer .menu a:hover
+    {
+    opacity: 1;
+    }
+    
+    footer p
+    {
+    color:#fff;
+    text-align: center;
+    margin-top: 15px
+    }
+    
+    footer .wave
+    {
+          position: absolute;
+          top: -100px;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background:url(bwave.png);
+    background-size: 1000px 100px;
+    }
+    footer .wave#wave1
+    {
+    z-index: 1000;
+    opacity: 1;
+    bottom: 0;
+    animation: animatewave 2s linear infinite;
+    }
+    footer .wave#wave2
+    {
+    z-index: 999;
+    opacity: 0.5;
+    bottom: 0;
+    animation: animatewave_2 3s linear infinite;
+    }
+    footer .wave#wave3
+    {
+    z-index: 995;
+    opacity: 0.3;
+    bottom: 0;
+    animation: animatewave_3 4s linear infinite;
+    }
+    footer .wave#wave4
+    {
+    z-index: 990;
+    opacity: 0.1;
+    bottom: 0;
+    animation: animatewave_4 4s linear infinite;
+    }
+    @keyframes animatewave
+    {
+    0%{background-position-x: 1000px;}
+    0%{background-position-x: 1000px;}
+    }
+    @keyframes animatewave_2
+    {
+    0%{background-position-x: 08px;}
+    0%{background-position-x: 1000px;}
+    }
+    @keyframes animatewave_3
+    {
+    0%{background-position-x: 334px;}
+    0%{background-position-x: 1000px;}
+    }
+    @keyframes animatewave_4
+    {
+    0%{background-position-x: 844px;}
+    0%{background-position-x: 1000px;}
+    }
+    #t6{width: 34%;
+    float: left;
+  margin-left: 15%;}
+    #t5{width: 49%;
+    float: right;}
+    </style>
+</head>
+<body bgcolor="black">
+    <div id="body1">
+    <nav>
+        <div class="search-box">
+          <input type="text" placeholder="Search...">
+        </div>
+        <div class="logo">
+            <a href="logo.html"><img src="dev.png" alt="Logo"></a>
+          <h1 style="color:#fff">Aditya Kumar.in</h1>
+        </div>
+        <ul>
+        <li><a href="intex.html">Home</a></li>
+          <li><a href="about me.html">About</a></li>
+          <li><a href="epk.html">Epk</a></li>
+          <li><a href="TEAMARK.html">Join Us</a></li>
+          <li><a href="LINKS.html">Contact</a></li>
+          
+        </ul>
+      </nav>
+    </div>
+    <head></head>
+    <body link="orange"><br><br>
+      <center><h3 style="color:white;">ARK-Musical Artist Press Kit</h3></center><br>
+                <div id="t6"><h4 align="top" style="color: White;">All About The Artist </h4>
+                <p style="color: White;">ARK is a Indian artist based in the Haryana.With exemplary music of all kinds from EDMs to soulful tunes for your late night walks. His varied choices have bloomed because of exposure to Hip Hop, Western Rap,Bollywood music along with early traning in Indian Shastriya (Classical) music. He had been inspired by the works of Martin Garrix, Jacku, Diplo, Jonas Aden and soon some insanely talented Indian artists Like Lost Stories, Nucleya, Ritviz, Iqlipse Nova and Prateek Kuhad exposed him to the India Music Industry.<p>
+                  <p style="color: white;">ARK had many reputed channels like, <a href="https://youtube.com/@Emotion-Pw?si=C6UAVeuvyhf8o82Z">Emotion-Pw</a>,<a href="https://youtube.com/@Arkverse.?si=IQSew71dXaGRMO-Y">ARK</a>and<a href="https://youtube.com/@gyanibro47?si=YhyOOotyDNfLLnx1">GT HUB</a>
+                  hope you will check it out and also do Like Subscribe</p>
+                </p>
+                </p></div>
+          <div id="t5"><h2 style="color:white; margin-bottom:2.8px;">Featuring Song:-</h2><iframe width="560" height="315"  src="https://www.youtube.com/embed/ILnJtiaquzQ?si=x6PiLSVx3NiMG6nE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></center>
+    
+      <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <footer>
+      <div>
+        <div class="wave" id="wave1"></div>
+        <div class="wave" id="wave2"></div>
+        <div class="wave" id="wave3"></div>
+        <div class="wave" id="wave4"></div>
+    </div>
+    <br><br><br>
+    <ul class="social_icon">
+      <li><a href="https://facebook.com/ark(adi.r.kumar)/follow-UHY38jhsdf72"><ion-icon name="logo-facebook"></ion-icon></a></li>
+      <li><a href="https://in.linkedin.com/in/aditya-kumar-b94a03277"><ion-icon name="logo-linkedin"></ion-icon></a></li>
+      <li><a href="https://twitter.com/aditya-kumar/login-uty95sarASrf"><ion-icon name="logo-twitter"></ion-icon></a></li>
+      <li><a href="https://youtube.com/@gyanibro47"><ion-icon name="logo-youtube"></ion-icon></a></li>
+      <li><a href="https://instagram.com/aditya_kumar_2602?igshid=NTc4MTIwNjQ2YQ=="><ion-icon name="logo-instagram"></ion-icon></a></li>
+      </ul>
+    <ul class="menu">
+    <li><a href="intex.html">Home</a></li>
+    <li><a href="TEAMARK.html">Join Us</a></li>
+    <li><a href="My Songs.html">EPK</a></li>
+    <li><a href="about me.html">About Us</a></li>
+    <li><a href="TEAMARK.html">Team</a></li>
+    <li><a href="LINKS.html">Contract</a></li>
+    </ul>
+    <p>©2023 | All Rights Reserved  </p>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function() {
+        const typed = new Typed('#typed-output', {
+          strings: ["<span class='highlight'>Indian</span>",
+           "<span class='highlight'>Saraswatian</span>",
+           "<span class='highlight'>Youtuber</span>",
+           "<span class='highlight'>Coder</span>",
+           "<span class='highlight'>Freelancer</span>",
+           "<span class='highlight'>Student</span>",
+           "<span class='highlight'>Developer</span>",
+           "<span class='highlight'>Musician</span>",
+    
+          ],
+          typeSpeed: 50,
+          backSpeed: 40,
+          loop: true,
+          smartBackspace: true,
+          shuffle: true,
+          showCursor: false,
+          cursorChar: "_",
+          startDelay: 100,
+        });
+      });
+    </script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    
+</body>
+</html>

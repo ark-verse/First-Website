@@ -1,0 +1,363 @@
+<html>
+<head><meta charset="utf-8">
+<title>MY WORLD</title>
+
+<style>
+ * {margin: 0; padding: 0;}
+        body {background: black;}
+  
+footer{
+  position: fixed;
+  bottom: 0;
+}
+.were{
+  position: absolute;
+
+}
+body{
+  overflow: unset;
+}
+    /* Styles for the navigation */
+
+ nav {
+      background-color: #1cbd04;
+      height: 99PX;
+     display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav ul {
+      margin: 0;
+      padding: 0;
+      list-style-type: none;
+     display: flex;
+    }
+
+    nav li {
+      margin-right: 20px;
+    }
+
+    nav a {
+     display: block;
+      color: white;
+      text-align: center;
+      padding: 14px 16px;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      color: #09064f;
+    }
+
+    /* Styles for the logo */
+    .logo {
+     display: flex;
+      align-items: center;
+      margin-right: 20px;
+    }
+
+      .logo img {
+      height: 90px;
+      width: auto;
+      margin-left: 10px;
+    }
+
+    /* Styles for the search box */
+    .search-box {
+      margin-left: 20px;
+    }
+
+    .search-box input[type="text"] {
+      padding: 8px;
+      border-radius: 5px;
+      border: none;
+    }
+
+    /* Media query for responsive navigation */
+    @media screen and (max-width: 600px) {
+      nav {
+        flex-direction: column;
+        height: auto;
+      }
+
+      nav ul {
+        flex-direction: column;
+      }
+
+      .logo {
+        margin: 10px;
+      }
+
+      .search-box {
+        margin: 10px;
+      }
+    }
+
+#body2{
+text-align:center;}
+  img{
+  height: 85vh;
+  right: 20px;
+}
+.cols{
+  bottom: 0;
+}
+.topline{
+ display: block;
+  position: relative;
+  font-size: 35px;
+  letter-spacing: 5px;
+  color: #828d92ab;
+}
+.topline::after{
+  position: absolute;
+  content: '';
+  height: 4px;
+  width: 45px;
+  bottom: 10px;
+  background-color: blue;
+}
+#typed-output{
+  color: #1d7af3;
+}
+.pop{
+  height: 80px;
+}
+#typed-output {
+      font-size: 80px;
+      text-transform: capitalize;
+    }
+#op{
+ display: block;
+  width: 90%;
+  font-size: 1.2em;
+  color: #828d92ab;
+}
+.imgbox{
+  position: relative;
+  height: 100%;
+  width: 100%;
+}
+.imgbox img{
+  z-index: 2;
+  height: 78.5vh;
+  position: relative;
+  animation: animateuser 3s linear infinite;
+}
+@keyframes animateuser {
+ 50%{
+bottom: 20%;
+ } 
+}
+.imgbox #splash{
+  z-index: 1;
+  position: absolute;
+  top: 50%;
+  left:0;
+  overflow: hidden;
+
+animation: animate 4s linear infinite;
+}
+@keyframes animate {
+  50%{
+
+    top: -90px;
+    right: 20px;
+  }
+}
+.uot{
+  display: inline-flex;
+  size: 80px;
+}
+.highlight{
+  size: 30px;
+}
+footer{
+position: fixed;
+left: 0;
+right: 0;
+background: #1cbd04;
+align-content: bottom;
+display: flexbox;
+justify-content: center;
+
+flex-direction:column;
+font-family:calibri;
+}
+footer .social_icon, .menu
+
+{
+position:relative;
+display: flex;
+justify-content: center;
+margin: 10px 0;
+flex-wrap: wrap;
+}
+footer .social_icon li, .menu
+
+{
+list-style: none;
+}
+footer .social_icon li a, .menu a
+
+{
+font-size: 2em;
+color: #fff;
+margin: 0 10px;
+display: inline-block;
+transition: 0.5s;
+}
+footer .social_icon li a:hover
+{
+transform: translateY(-10px)
+}
+footer .menu a
+{
+font-size: 1.2em;
+color: #fff;
+margin: 0 10px;
+display: inline-block;
+transition: 0.5s;
+text-decoration: none;
+opacity: 0.70;
+}
+footer .menu a:hover
+{
+opacity: 1;
+}
+
+footer p
+{
+color:#fff;
+text-align: center;
+margin-top: 15px
+}
+
+footer .wave
+{
+      position: absolute;
+      top: -100px;
+left: 0;
+width: 100%;
+height: 100px;
+background:url(Gwave.png);
+background-size: 1000px 100px;
+}
+footer .wave#wave1
+{
+z-index: 1000;
+opacity: 1;
+bottom: 0;
+animation: animatewave 2s linear infinite;
+}
+footer .wave#wave2
+{
+z-index: 999;
+opacity: 0.5;
+bottom: 0;
+animation: animatewave_2 3s linear infinite;
+}
+footer .wave#wave3
+{
+z-index: 995;
+opacity: 0.3;
+bottom: 0;
+animation: animatewave_3 4s linear infinite;
+}
+footer .wave#wave4
+{
+z-index: 990;
+opacity: 0.1;
+bottom: 0;
+animation: animatewave_4 4s linear infinite;
+}
+@keyframes animatewave
+{
+0%{background-position-x: 1000px;}
+0%{background-position-x: 1000px;}
+}
+@keyframes animatewave_2
+{
+0%{background-position-x: 08px;}
+0%{background-position-x: 1000px;}
+}
+@keyframes animatewave_3
+{
+0%{background-position-x: 334px;}
+0%{background-position-x: 1000px;}
+}
+@keyframes animatewave_4
+{
+0%{background-position-x: 844px;}
+0%{background-position-x: 1000px;}
+}
+
+</style>
+</head>
+<body bgcolor="#0000" link="aqua" vlink="aqua"> 
+<!------------------------------------------------------------------------------------------------------------------------------------------------------------row1---->
+<div id="body2">
+<nav>
+    <div class="search-box">
+      <input type="text" placeholder="Search...">
+    </div>
+    <div class="logo">
+       <a href="logo.html"><img src="dev.png" alt="Logo"></a>
+      <h1>Aditya Kumar.in</h1>
+    </div>
+    <ul>
+      <li><a href="intex.html">Home</a></li>
+      <li><a href="epk.html">Epk</a></li>
+      <li><a href="about me.html">About</a></li>
+      <li><a href="TEAMARK.html">Join Us</a></li>
+      <li><a href="LINKS.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div>
+    <br><br><br> </div>
+<!-- <div class="ert"><div class="uot"><span class="ty"><img class="pop" src="you.png" alt="EEE"></span>
+<div class="frt"><p id="typed-output" style="
+       margin-top: 0px;
+       margin-bottom: 0px;">
+     <span class="highlight" style="z-index: 0;">INDIAN</span></div></div><div>
+     <p id="op" style="left: 400px;" style="z-index: 9;">
+      Hey there! I'm ARK, but you can call me your one-stop solution for creativity and problem-solving . 🇮🇳 As an Indian-born freelancer, I wear many hats – YouTuber, coder, student, and developer, to name a few ⌨️‍.</p>
+     <p id="op">What truly sets me apart is my passion for breaking boundaries . I don't shy away from challenges, instead, I see them as opportunities to craft innovative solutions that make a real difference.</p>
+     <p id="op">Whether you're looking for engaging content on YouTube, need help with coding a project, or simply want to bounce around ideas, I'm your guy.  So, let's connect and see what magic we can create together! ✨</p>
+</div> -->
+<div>
+  <img src="asr.png" height="5px" width="800px" alt="h">
+</div>
+ <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<footer>
+  <div>
+    <div class="wave" id="wave1"></div>
+    <div class="wave" id="wave2"></div>
+    <div class="wave" id="wave3"></div>
+    <div class="wave" id="wave4"></div>
+</div>
+<br><br><br><br><br><br>
+<ul class="social_icon">
+  <li><a href="https://facebook.com/ark(adi.r.kumar)/follow-UHY38jhsdf72"><ion-icon name="logo-facebook"></ion-icon></a></li>
+  <li><a href="https://in.linkedin.com/in/aditya-kumar-b94a03277"><ion-icon name="logo-linkedin"></ion-icon></a></li>
+  <li><a href="https://twitter.com/aditya-kumar/login-uty95sarASrf"><ion-icon name="logo-twitter"></ion-icon></a></li>
+  <li><a href="https://youtube.com/@gyanibro47"><ion-icon name="logo-youtube"></ion-icon></a></li>
+  <li><a href="https://instagram.com/aditya_kumar_2602?igshid=NTc4MTIwNjQ2YQ=="><ion-icon name="logo-instagram"></ion-icon></a></li>
+  </ul>
+<ul class="menu">
+<li><a href="intex.html">Home</a></li>
+<li><a href="TEAMARK.html">Join Us</a></li>
+<li><a href="epk.html">Epk</a></li>
+<li><a href="about me.html">About Us</a></li>
+<li><a href="#">Team</a></li>
+<li><a href="LINKS.html">Contract</a></li>
+</ul>
+<p>©2023 | All Rights Reserved  </p>
+</footer>
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+</html>
